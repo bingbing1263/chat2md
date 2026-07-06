@@ -1,10 +1,10 @@
-# Privacy Policy — DeepSeek Chat to Markdown
+# Privacy Policy — AI Chat to Markdown
 
-**Last updated: June 2026**
+**Last updated: July 2026**
 
 ## Overview
 
-DeepSeek Chat to Markdown ("the Extension") is a browser extension that exports conversations from the DeepSeek chat website to local Markdown files. We are committed to protecting your privacy.
+AI Chat to Markdown ("the Extension") is a browser extension that exports conversations from supported AI chat websites (DeepSeek, ChatGPT, and Gemini) to local Markdown files. We are committed to protecting your privacy.
 
 ## Data Collection
 
@@ -23,7 +23,7 @@ Specifically, the Extension:
 
 All processing happens entirely **locally within your browser**:
 
-1. When you click the export button, the Extension reads the visible DOM content of the current DeepSeek chat page.
+1. When you click the export button, the Extension reads the visible DOM content of the current AI chat page.
 2. It formats the conversation text into a Markdown file in memory.
 3. It saves the file directly to your device using the browser's built-in download API.
 
@@ -34,7 +34,7 @@ No data ever leaves your device.
 | Permission | Reason |
 |---|---|
 | `downloads` | Required to save the exported `.md` file to your local device |
-| Access to `chat.deepseek.com` | Required to read the chat conversation from the page |
+| Access to `chat.deepseek.com`, `chatgpt.com`, `chat.openai.com`, and `gemini.google.com` | Required to read the chat conversation from the supported pages |
 
 ## Third Parties
 
